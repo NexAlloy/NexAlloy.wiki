@@ -1,8 +1,6 @@
-## 🛠️ LSPosed Troubleshooting Guide
-
 Many issues encountered with this module stem from incorrect profile optimization. Before asking for help, please try the following steps to resolve common problems.
 
-### 🔴 Common Symptoms
+### Common Symptoms
 
 These issues indicate that the LSPosed module is not correctly hooking into the target application.
 
@@ -13,7 +11,7 @@ These issues indicate that the LSPosed module is not correctly hooking into the 
 
 ---
 
-### ✅ Troubleshooting Steps (The Fix)
+### Troubleshooting Steps
 
 The fix depends on the **root environment** you are using.
 
