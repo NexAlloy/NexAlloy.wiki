@@ -22,10 +22,10 @@ The fix depends on the **root environment** you are using.
 * **Step 1: Verify Magisk DenyList (or Zygisk DenyList)**
     * Ensure that the target applications (e.g., Spotify, YouTube) are **NOT** included in the Magisk DenyList (or Zygisk DenyList) configuration.
 * **Step 2: Re-optimize and Force Stop**
-    * In the **LSPosed Manager**, go to the **Scope** settings page.
+    * In the **LSPosed Manager**, go to the Module Scope settings page.
     * **Long-press** on the target application(s) (e.g., Spotify, YouTube).
     * In the menu that appears, tap **"Re-optimize"**.
-    * **Force Stop** the target application(s) immediately after the optimization.
+    * **Force Stop** the target application(s) after the optimization.
 
 ---
 
@@ -38,7 +38,7 @@ The fix depends on the **root environment** you are using.
     * Set the app's **App Profile** to **Custom**.
     * **Disable** the **umount modules** toggle switch for that app.
 * **Step 2: Re-optimize and Force Stop**
-    * In the **LSPosed Manager**, go to the **Scope** settings page.
+    * In the **LSPosed Manager**, go to the Module Scope settings page.
     * **Long-press** on the target application(s) (e.g., Spotify, YouTube).
     * In the menu that appears, tap **"Re-optimize"**.
-    * **Force Stop** the target application(s) immediately after the optimization.
+    * **Force Stop** the target application(s) after the optimization.
