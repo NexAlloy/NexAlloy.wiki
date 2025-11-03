@@ -1,0 +1,44 @@
+## 🛠️ LSPosed Troubleshooting Guide
+
+Many issues encountered with this module stem from incorrect profile optimization. Before asking for help, please try the following steps to resolve common problems.
+
+### 🔴 Common Symptoms
+
+These issues indicate that the LSPosed module is not correctly hooking into the target application.
+
+| Application | Symptom |
+| :--- | :--- |
+| **Spotify** | Audio advertisements are still playing, and the "Premium" tab at the bottom does not disappear. |
+| **YouTube** | Background playback is not working. |
+
+---
+
+### ✅ Troubleshooting Steps (The Fix)
+
+The fix depends on the **root environment** you are using.
+
+#### 1. For Magisk Users
+
+* **Step 1: Verify Magisk DenyList (or Zygisk DenyList)**
+    * Ensure that the target applications (e.g., Spotify, YouTube) are **NOT** included in the Magisk DenyList (or Zygisk DenyList) configuration.
+* **Step 2: Re-optimize and Force Stop**
+    * In the **LSPosed Manager**, go to the **Scope** settings page.
+    * **Long-press** on the target application(s) (e.g., Spotify, YouTube).
+    * In the menu that appears, tap **"Re-optimize"**.
+    * **Force Stop** the target application(s) immediately after the optimization.
+
+---
+
+#### 2. For KernelSU Users
+
+* **Step 1: Adjust App Profile in KernelSU Manager**
+    * Open the **KernelSU Manager** application.
+    * Go to the **Superuser** tab.
+    * Find the target application(s) (e.g., Spotify, YouTube).
+    * Set the app's **App Profile** to **Custom**.
+    * **Disable** the **umount modules** toggle switch for that app.
+* **Step 2: Re-optimize and Force Stop**
+    * In the **LSPosed Manager**, go to the **Scope** settings page.
+    * **Long-press** on the target application(s) (e.g., Spotify, YouTube).
+    * In the menu that appears, tap **"Re-optimize"**.
+    * **Force Stop** the target application(s) immediately after the optimization.
