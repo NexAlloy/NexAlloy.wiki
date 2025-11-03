@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## **Q: How do I use Xposed modules like this one?**
 
 **A:** Xposed modules **strictly require root access** (often referred to as "jailbreaking" on Android).
