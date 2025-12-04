@@ -8,15 +8,19 @@ If your device is already rooted but you are unfamiliar with the necessary frame
 
 ## **Q: Is there any way I can use this module without rooting my phone?**
 
-A: Yes, but you should always first consider [ReVanced Manager](https://revanced.app) for patching applications.
+A: This project was created for the convenience of LSPosed users.  
+If you do not have root access, please refer to the official ReVanced project at https://revanced.app
 
-If the application does not rely on GMS, you can use patchers like `LSPatch`, `NPatch`, or `FPA` to inject the hook framework into the APK.
+## **Q: Working Spotify mod APK where?**
 
-## **Q: I am experiencing issues with Spotify, such as songs skipping, an empty playlist, or other playback problems.**
+A: Join xManager Discord Server for latest news.  
 
-**A: Unfortunately, these specific issues are generally caused by changes on Spotify's server side and are often outside the module's control.**  
-**Additionally, you must verify your account region settings.** Spotify free accounts can typically only be used outside the registered country or region for a maximum of **14 days**. Ensure your current IP address region matches the country set in your Spotify account profile.  
-*If the issue persists, ensure you are using a **supported version of the Spotify app** and have followed the **Troubleshooting Steps** (Re-optimize and Force Stop).*
+## **Q: Spotify is skipping songs.**
+
+A: Spotify free accounts can typically only be used outside the registered country or region for a maximum of **14 days**. Ensure your current IP address region matches the country set in your Spotify account profile.  
+
+## **Q: Spotify still works as it does for free-tier users**
+A: Follow the **LSPosed Troubleshooting Steps**
 
 ## **Q: When opening the target application, I see the error message: "ReVanced Xposed module does not work with patched app"**
 **A:** This error typically occurs because the previous **"Mount Install"** performed by the ReVanced Manager was **not properly uninstalled**. The system is still trying to mount the patched app via a boot script, which conflicts with the separate Xposed module.
