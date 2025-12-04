@@ -9,7 +9,8 @@ If your device is already rooted but you are unfamiliar with the necessary frame
 ## **Q: Is there any way I can use this module without rooting my phone?**
 
 A: This project was created for the convenience of LSPosed users.  
-If you do not have root access, please refer to the official ReVanced project at https://revanced.app
+If you do not have root access, please refer to the official ReVanced project at https://revanced.app  
+**I DON'T MAKE MODDED APKS STOP ASKING**
 
 ## **Q: Working Spotify mod APK where?**
 
