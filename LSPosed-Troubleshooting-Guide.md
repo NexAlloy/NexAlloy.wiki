@@ -23,7 +23,6 @@ The fix depends on the **root environment** you are using.
     * In the **LSPosed Manager**, go to the Module Scope settings page.
     * **Long-press** on the target application(s) (e.g., Spotify, YouTube).
     * In the menu that appears, tap **"Re-optimize"**.
-    * **Force Stop** the target application(s) after the optimization.
 
 ---
 
@@ -39,4 +38,3 @@ The fix depends on the **root environment** you are using.
     * In the **LSPosed Manager**, go to the Module Scope settings page.
     * **Long-press** on the target application(s) (e.g., Spotify, YouTube).
     * In the menu that appears, tap **"Re-optimize"**.
-    * **Force Stop** the target application(s) after the optimization.
