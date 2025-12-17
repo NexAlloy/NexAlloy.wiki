@@ -14,7 +14,7 @@ If you do not have root access, please refer to the official ReVanced project at
 
 ## **Q: Working Spotify mod APK where?**
 
-A: Join xManager Discord Server for latest news.  
+A: Join [xManager Discord Server](https://www.xmanagerapp.com/links) for latest news.  
 
 ## **Q: Spotify is skipping songs.**
 
