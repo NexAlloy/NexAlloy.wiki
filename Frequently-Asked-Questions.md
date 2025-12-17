@@ -21,7 +21,7 @@ A: Join xManager Discord Server for latest news.
 A: Spotify free accounts can typically only be used outside the registered country or region for a maximum of **14 days**. Ensure your current IP address region matches the country set in your Spotify account profile.  
 
 ## **Q: Spotify still works as it does for free-tier users**
-A: Follow the **LSPosed Troubleshooting Steps**
+A: Follow the [LSPosed Troubleshooting Steps](https://github.com/chsbuffer/ReVancedXposed/wiki/LSPosed-Troubleshooting-Guide)
 
 ## **Q: When opening the target application, I see the error message: "ReVanced Xposed module does not work with patched app"**
 **A:** This error typically occurs because the previous **"Mount Install"** performed by the ReVanced Manager was **not properly uninstalled**. The system is still trying to mount the patched app via a boot script, which conflicts with the separate Xposed module.
