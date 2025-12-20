@@ -38,3 +38,7 @@ The fix depends on the **root environment** you are using.
     * In the **LSPosed Manager**, go to the Module Scope settings page.
     * **Long-press** on the target application(s) (e.g., Spotify, YouTube).
     * In the menu that appears, tap **"Re-optimize"**.
+
+### Still not working
+If none of the above methods work, there must be other reasons causing the incorrect optimization profile. The **final solution** is to **reinstall the target application** whenever issues arise.   
+If you discover a stable solution, please inform me through the support channels.
