@@ -7,7 +7,7 @@ These issues indicate that the LSPosed module is not correctly hooking into the 
 | Application | Symptom |
 | :--- | :--- |
 | **Spotify** | Audio advertisements are still playing, and the "Premium" tab at the bottom does not disappear. |
-| **YouTube** | Background playback is not working. |
+| **YouTube** | Swipe controls, Background playback on lock screen not work. |
 
 ---
 
