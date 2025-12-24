@@ -1,4 +1,6 @@
-Many issues encountered with this module stem from incorrect profile optimization. Before asking for help, please try the following steps to resolve common problems.
+Many issues with this module stem from an **incorrect environment setup** or **conflicting system optimizations**. Frequently, when Android performs background compilation, it inlines parts of an app's code to improve performance. This process can cause hooks to fail because the original methods are effectively "erased" or bypassed during execution. Furthermore, improper configurations in Magisk or KernelSU—such as misconfigured DenyLists or Unmount settings—can prevent the module from interacting with the target process entirely.
+
+Before asking for help, please try the following steps to resolve common problems:
 
 ### Common Symptoms
 
