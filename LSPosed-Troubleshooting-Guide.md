@@ -19,8 +19,6 @@ The fix depends on the **root environment** you are using.
 
 #### 1. For Magisk Users
 
-#### 1. For Magisk Users
-
 * **Step 1: Check "Enforce DenyList" Setting**
     * Open Magisk app -> Settings.
     * Ensure that **"Enforce DenyList"** is **DISABLED (OFF)**.
