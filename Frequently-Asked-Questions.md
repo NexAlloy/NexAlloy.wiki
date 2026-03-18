@@ -9,20 +9,7 @@ If your device is already rooted but you are unfamiliar with the necessary frame
 ## **Q: Is there any way I can use this module without rooting my phone?**
 
 A: This project was created for the convenience of LSPosed users.  
-If you do not have root access, please refer to the official ReVanced project at https://revanced.app, except for Spotify, they got a DMCA so they can't help with the Spotify at the moment.  
-**I DON'T MAKE MODDED APKS STOP ASKING**
-
-## **Q: Working Spotify mod APK where?**
-
-A: Before ReVanced paused patches for Spotify for legal reason,  they released a working test version that still works to this day.  
-There is something you need to know in order to use it, so find it on the [xManager Discord Server](https://www.xmanagerapp.com/links) and read the instructions.
-
-## **Q: Spotify is skipping songs.**
-
-A: Spotify free accounts can typically only be used outside the registered country or region for a maximum of **14 days**. Ensure your current IP address region matches the country set in your Spotify account profile.  
-
-## **Q: Spotify still works as it does for free-tier users**
-A: Follow the [LSPosed Troubleshooting Steps](https://github.com/chsbuffer/ReVancedXposed/wiki/LSPosed-Troubleshooting-Guide)
+If you do not have root access, please refer to the official ReVanced project at https://revanced.app.  
 
 ## **Q: YouTube background playback not work**
 A: Follow the [LSPosed Troubleshooting Steps](https://github.com/chsbuffer/ReVancedXposed/wiki/LSPosed-Troubleshooting-Guide)
