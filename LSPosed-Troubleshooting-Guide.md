@@ -20,7 +20,7 @@ The fix depends on the **root environment** you are using.
     * *Note: If this is enabled, Magisk will block LSPosed from injecting into any app in your list, making the module's scope settings irrelevant.*
 * **Step 2: Verify DenyList Selection**
     * Go to **"Configure DenyList"**.
-    * Ensure the target applications (e.g., Spotify, YouTube) are **NOT** checked.
+    * Ensure the target applications (e.g., YouTube) are **NOT** checked.
 * **Step 3: Re-optimize**
     * In the **LSPosed Manager**, go to the module's **Scope** settings.
     * **Long-press** on the target application(s).
@@ -32,7 +32,7 @@ The fix depends on the **root environment** you are using.
 * **Step 1: Adjust App Profile in KernelSU Manager**
     * Open the **KernelSU Manager** application.
     * Go to the **Superuser** tab.
-    * Find the target application(s) (e.g., Spotify, YouTube).
+    * Find the target application(s) (e.g., YouTube).
     * Set the app's **App Profile** to **Custom**.
     * **Disable** the **umount modules** toggle switch for that app.
 * **Step 2: Re-optimize**
