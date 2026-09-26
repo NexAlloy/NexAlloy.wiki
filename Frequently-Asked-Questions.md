@@ -1,7 +1,7 @@
 ## **Q: How do I use Xposed modules like this one?**
 **A:** Xposed modules **strictly require root access** (often referred to as "jailbreaking" on Android).
 
-If your device is already rooted but you are unfamiliar with the necessary framework, please download https://lsposed.zip and install it in Magisk or KernelSU Manager. To learn more, search for: `LSPosed JingMatrix` for installation instructions.
+If your device is already rooted but you are unfamiliar with the necessary framework, please download https://lsposed.zip and install it in Magisk or KernelSU Manager. To learn more, search for: `LSPosed`.
 
 *(Note: A comprehensive guide on rooting is beyond the scope of this FAQ, as the process varies greatly by device and carries potential risks.)*
 
